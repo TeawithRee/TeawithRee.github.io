@@ -15,59 +15,109 @@
   },
   "selected": [
     {
-      "url": "/ecology-our-thirsty-gardens.html",
-      "title": "Our Thirsty Gardens",
-      "image": "/ecology-our-thirsty-gardens.webp",
-      "alt": "holding on until the rain comes",
-      "caption": "Water feels different when we know it has limits.",
-      "desc": "COP31 ended without a deal, and Cape Town's water restrictions begin on 1 December. A gentle look at caring for our thirsty gardens this summer.",
+      "url": "/ecology-breathing-room.html",
+      "title": "Breathing Room",
+      "image": "/ecology-breathing-room.webp",
+      "alt": "small enough to miss, strong enough to stay",
+      "caption": "Some lives wait a long time to be noticed.",
+      "desc": "WWF's new report names 940 East African species new to science. Many were long known locally, and many live in places already shrinking.",
       "section": "Ecology",
       "homepageEligible": true,
       "approved": true,
-      "pathway": "reset",
+      "pathway": "becoming",
       "width": 1280,
-      "height": 853,
+      "height": 1920,
       "sizes": [
         480,
         900
       ]
     },
     {
-      "url": "/modern-tools-planning-a-podcast-with-ai-tools.html",
-      "title": "Planning a Podcast With AI Tools",
-      "image": "/modern-tools-planning-a-podcast-with-ai-tools.webp",
-      "alt": "thinking out loud, and finally being heard",
-      "caption": "Many voices in the planning. One voice at the microphone.",
-      "desc": "How AI tools like Claude, ChatGPT, Gemini and Manus help plan the What's Brewing podcast, while the story, the voice and the choices stay our own.",
+      "url": "/modern-tools-confronting-the-shadow.html",
+      "title": "Confronting the Shadow",
+      "image": "/modern-tools-confronting-the-shadow.webp",
+      "alt": "looking closely at what I’d rather not see",
+      "caption": "Honest looking is its own kind of safety.",
+      "desc": "Chips crossing borders, a trading platform locked for a week, fake sites waiting for a click. On the shadows our tools carry and what we're willing to look at.",
       "section": "Modern Tools",
       "homepageEligible": true,
       "approved": true,
-      "pathway": "becoming",
-      "width": 736,
-      "height": 1000,
+      "pathway": "reset",
+      "width": 1280,
+      "height": 1920,
       "sizes": [
-        480
+        480,
+        900
       ]
     },
     {
-      "url": "/inner-work-listening-to-our-roots.html",
-      "title": "Listening to Our Roots",
-      "image": "/inner-work-listening-to-our-roots.webp",
-      "alt": "something is taking root in me",
-      "caption": "What holds us steady grows where no one can see.",
-      "desc": "When meditation starts to feel stagnant, a gentle invitation to try something new and listen to what steadies us as the year draws to a close.",
-      "section": "Inner Work",
+      "url": "/wellbeing-the-serious-business-of-silly.html",
+      "title": "The Serious Business of Silly",
+      "image": "/wellbeing-the-serious-business-of-silly.webp",
+      "alt": "opening up just for the fun of it",
+      "caption": "Lightness is serious work for the body.",
+      "desc": "A new study of playful moments across 42 countries points to real wellbeing. On silliness, curiosity, a well-placed swear word and letting go.",
+      "section": "Wellbeing",
       "homepageEligible": true,
       "approved": true,
       "pathway": "renew",
-      "width": 736,
-      "height": 1104,
+      "width": 1280,
+      "height": 1964,
       "sizes": [
-        480
+        480,
+        900
       ]
     }
   ],
   "library": [
+    {
+      "url": "/ecology-breathing-room.html",
+      "title": "Breathing Room",
+      "image": "/ecology-breathing-room.webp",
+      "alt": "small enough to miss, strong enough to stay",
+      "caption": "Some lives wait a long time to be noticed.",
+      "desc": "WWF's new report names 940 East African species new to science. Many were long known locally, and many live in places already shrinking.",
+      "section": "Ecology",
+      "homepageEligible": true,
+      "approved": true,
+      "pathway": "becoming"
+    },
+    {
+      "url": "/modern-tools-confronting-the-shadow.html",
+      "title": "Confronting the Shadow",
+      "image": "/modern-tools-confronting-the-shadow.webp",
+      "alt": "looking closely at what I’d rather not see",
+      "caption": "Honest looking is its own kind of safety.",
+      "desc": "Chips crossing borders, a trading platform locked for a week, fake sites waiting for a click. On the shadows our tools carry and what we're willing to look at.",
+      "section": "Modern Tools",
+      "homepageEligible": true,
+      "approved": true,
+      "pathway": "reset"
+    },
+    {
+      "url": "/inner-work-the-things-we-let-pass.html",
+      "title": "The Things We Let Pass",
+      "image": "/inner-work-the-things-we-let-pass.webp",
+      "alt": "ready to be seen as I am",
+      "caption": "Every silence broken makes room for someone else’s voice.",
+      "desc": "Harm rarely begins with a raised hand. On what we encourage, enable and silence, and the small, brave steps that help everyone be heard.",
+      "section": "Inner Work",
+      "homepageEligible": true,
+      "approved": true,
+      "pathway": "becoming"
+    },
+    {
+      "url": "/wellbeing-the-serious-business-of-silly.html",
+      "title": "The Serious Business of Silly",
+      "image": "/wellbeing-the-serious-business-of-silly.webp",
+      "alt": "opening up just for the fun of it",
+      "caption": "Lightness is serious work for the body.",
+      "desc": "A new study of playful moments across 42 countries points to real wellbeing. On silliness, curiosity, a well-placed swear word and letting go.",
+      "section": "Wellbeing",
+      "homepageEligible": true,
+      "approved": true,
+      "pathway": "renew"
+    },
     {
       "url": "/ecology-our-thirsty-gardens.html",
       "title": "Our Thirsty Gardens",
