@@ -15,30 +15,30 @@
   },
   "selected": [
     {
-      "url": "/ecology-breathing-room.html",
-      "title": "Breathing Room",
-      "image": "/ecology-breathing-room.webp",
-      "alt": "small enough to miss, strong enough to stay",
-      "caption": "Some lives wait a long time to be noticed.",
-      "desc": "WWF's new report names 940 East African species new to science. Many were long known locally, and many live in places already shrinking.",
+      "url": "/ecology-what-the-ice-keeps.html",
+      "title": "What the Ice Keeps",
+      "image": "/ecology-what-the-ice-keeps.webp",
+      "alt": "a stillness so complete it almost aches",
+      "caption": "What we hold too tightly stops flowing.",
+      "desc": "After the UN Water Conference in Abu Dhabi, a reflection on the 2.1 billion people without safe drinking water, and on what we hold onto.",
       "section": "Ecology",
       "homepageEligible": true,
       "approved": true,
-      "pathway": "becoming",
+      "pathway": "reset",
       "width": 1280,
-      "height": 1920,
+      "height": 1919,
       "sizes": [
         480,
         900
       ]
     },
     {
-      "url": "/modern-tools-confronting-the-shadow.html",
-      "title": "Confronting the Shadow",
-      "image": "/modern-tools-confronting-the-shadow.webp",
-      "alt": "looking closely at what I’d rather not see",
-      "caption": "Honest looking is its own kind of safety.",
-      "desc": "Chips crossing borders, a trading platform locked for a week, fake sites waiting for a click. On the shadows our tools carry and what we're willing to look at.",
+      "url": "/modern-tools-seven-seconds.html",
+      "title": "Seven Seconds",
+      "image": "/modern-tools-seven-seconds.webp",
+      "alt": "paths waiting to be chosen",
+      "caption": "Every habit is a path we keep walking.",
+      "desc": "New research finds one phone notification costs about seven seconds of focus, and how often we check matters more than total screen time.",
       "section": "Modern Tools",
       "homepageEligible": true,
       "approved": true,
@@ -51,25 +51,72 @@
       ]
     },
     {
-      "url": "/wellbeing-the-serious-business-of-silly.html",
-      "title": "The Serious Business of Silly",
-      "image": "/wellbeing-the-serious-business-of-silly.webp",
-      "alt": "opening up just for the fun of it",
-      "caption": "Lightness is serious work for the body.",
-      "desc": "A new study of playful moments across 42 countries points to real wellbeing. On silliness, curiosity, a well-placed swear word and letting go.",
+      "url": "/wellbeing-off-duty.html",
+      "title": "Off Duty",
+      "image": "/wellbeing-off-duty.webp",
+      "alt": "complete, unbothered contentment",
+      "caption": "Joy arrives in small doses, often.",
+      "desc": "A new Innsbruck study suggests petting a dog may soften how our bodies meet the next stressful moment. On rest, play and joy.",
       "section": "Wellbeing",
       "homepageEligible": true,
       "approved": true,
       "pathway": "renew",
-      "width": 1280,
-      "height": 1964,
+      "width": 864,
+      "height": 1152,
       "sizes": [
-        480,
-        900
+        480
       ]
     }
   ],
   "library": [
+    {
+      "url": "/ecology-what-the-ice-keeps.html",
+      "title": "What the Ice Keeps",
+      "image": "/ecology-what-the-ice-keeps.webp",
+      "alt": "a stillness so complete it almost aches",
+      "caption": "What we hold too tightly stops flowing.",
+      "desc": "After the UN Water Conference in Abu Dhabi, a reflection on the 2.1 billion people without safe drinking water, and on what we hold onto.",
+      "section": "Ecology",
+      "homepageEligible": true,
+      "approved": true,
+      "pathway": "reset"
+    },
+    {
+      "url": "/modern-tools-seven-seconds.html",
+      "title": "Seven Seconds",
+      "image": "/modern-tools-seven-seconds.webp",
+      "alt": "paths waiting to be chosen",
+      "caption": "Every habit is a path we keep walking.",
+      "desc": "New research finds one phone notification costs about seven seconds of focus, and how often we check matters more than total screen time.",
+      "section": "Modern Tools",
+      "homepageEligible": true,
+      "approved": true,
+      "pathway": "reset"
+    },
+    {
+      "url": "/inner-work-well-used.html",
+      "title": "Well Used",
+      "image": "/inner-work-well-used.webp",
+      "alt": "the happy chaos of something being made",
+      "caption": "Every mark is a try.",
+      "desc": "Data from 22 countries links arts engagement with greater wellbeing and less loneliness. On making a mess, permission and beginning again.",
+      "section": "Inner Work",
+      "homepageEligible": true,
+      "approved": true,
+      "pathway": "becoming"
+    },
+    {
+      "url": "/wellbeing-off-duty.html",
+      "title": "Off Duty",
+      "image": "/wellbeing-off-duty.webp",
+      "alt": "complete, unbothered contentment",
+      "caption": "Joy arrives in small doses, often.",
+      "desc": "A new Innsbruck study suggests petting a dog may soften how our bodies meet the next stressful moment. On rest, play and joy.",
+      "section": "Wellbeing",
+      "homepageEligible": true,
+      "approved": true,
+      "pathway": "renew"
+    },
     {
       "url": "/ecology-breathing-room.html",
       "title": "Breathing Room",
