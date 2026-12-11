@@ -1,0 +1,12 @@
+# Local-only OS files
+.DS_Store
+Thumbs.db
+
+# Editor temporary files
+*.swp
+*.swo
+*~
+
+# Tea with Ree local working notes
+*working*notes*.md
+*working*notes*.docx
