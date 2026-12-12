@@ -2049,3 +2049,17 @@ main.art h1:has(.title-share-wrap) {
 @media (prefers-reduced-motion: reduce) {
   .article-share-option { transition: none; }
 }
+
+
+/* Article invitation to The First Pour */
+.article-newsletter {
+  max-width: 42rem;
+  margin: 2.5rem auto 1rem;
+  padding: 1.4rem 1.5rem;
+  border-top: 1px solid var(--line-strong);
+  border-bottom: 1px solid var(--line-strong);
+  text-align: center;
+  color: var(--ink-muted);
+}
+.article-newsletter p { margin: .35rem 0; }
+.article-newsletter a { color: var(--ink); text-decoration: underline; text-decoration-color: var(--accent); text-underline-offset: .2em; }
