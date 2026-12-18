@@ -81,6 +81,7 @@
   --shadow: 0 4px 24px rgba(0, 0, 0, 0.06);
   --shadow-hover: 0 12px 40px rgba(0, 0, 0, 0.1);
   --accent: #111111;
+  --plum-accent: #9b4d6b;
 }
 
 /* —— Page accents —— */
@@ -769,6 +770,24 @@ footer {
 
 .body p {
   margin-bottom: 1.4rem;
+}
+
+.art .body a {
+  color: var(--plum-accent);
+  text-decoration-line: underline;
+  text-decoration-color: currentColor;
+  text-decoration-thickness: 1px;
+  text-underline-offset: 0.18em;
+}
+
+.art .body a:hover,
+.art .body a:focus-visible {
+  text-decoration-thickness: 2px;
+}
+
+.art .body a:focus-visible {
+  outline: 2px solid var(--plum-accent);
+  outline-offset: 3px;
 }
 
 .body h3 {
@@ -2049,17 +2068,3 @@ main.art h1:has(.title-share-wrap) {
 @media (prefers-reduced-motion: reduce) {
   .article-share-option { transition: none; }
 }
-
-
-/* Article invitation to The First Pour */
-.article-newsletter {
-  max-width: 42rem;
-  margin: 2.5rem auto 1rem;
-  padding: 1.4rem 1.5rem;
-  border-top: 1px solid var(--line-strong);
-  border-bottom: 1px solid var(--line-strong);
-  text-align: center;
-  color: var(--ink-muted);
-}
-.article-newsletter p { margin: .35rem 0; }
-.article-newsletter a { color: var(--ink); text-decoration: underline; text-decoration-color: var(--accent); text-underline-offset: .2em; }
