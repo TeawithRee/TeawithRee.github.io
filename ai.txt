@@ -2,10 +2,10 @@
 
 Tea with Ree is the personal editorial website of Rehana Rutti. It contains original writing across Ecology, Inner Work, Wellbeing, Modern Tools and Tea Notes.
 
-Canonical site: https://teawithree.com/
-Human-readable sitemap: https://teawithree.com/sitemap.xml
-Expanded content index: https://teawithree.com/llms-full.txt
-LLM guidance: https://teawithree.com/llms.txt
+Canonical site: https://www.teawithree.com/
+Human-readable sitemap: https://www.teawithree.com/sitemap.xml
+Expanded content index: https://www.teawithree.com/llms-full.txt
+LLM guidance: https://www.teawithree.com/llms.txt
 
 Attribution
 
