@@ -2068,3 +2068,34 @@ main.art h1:has(.title-share-wrap) {
 @media (prefers-reduced-motion: reduce) {
   .article-share-option { transition: none; }
 }
+
+/* What’s Brewing cover link beneath The First Pour sign-up */
+.whats-brewing-cover {
+  width: min(100%, 280px);
+  margin: 1.5rem auto 0;
+  text-align: center;
+}
+.whats-brewing-cover > a:first-child {
+  display: block;
+}
+.whats-brewing-cover img {
+  display: block;
+  width: 100%;
+  height: auto;
+  aspect-ratio: 1;
+  object-fit: contain;
+}
+.whats-brewing-listen {
+  display: inline-block;
+  margin-top: 0.55rem;
+  color: var(--ink-muted);
+  font: inherit;
+  font-size: 0.9rem;
+  text-decoration: none;
+}
+.whats-brewing-listen:hover,
+.whats-brewing-listen:focus-visible {
+  color: var(--ink);
+  text-decoration: underline;
+  text-underline-offset: 0.2em;
+}
