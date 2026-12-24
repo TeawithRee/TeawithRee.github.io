@@ -15,34 +15,16 @@
   },
   "selected": [
     {
-      "url": "/ecology-the-elephants-walk.html",
-      "title": "The Elephant's Walk",
-      "image": "/ecology-the-elephants-walk.webp",
-      "alt": "trusting the way home",
-      "caption": "Some things fill again with patient care.",
-      "desc": "After at least 41 elephants died near a broken water pump in Botswana, a look at the seasonal pans WWF is restoring, and the dry places in us.",
+      "url": "/ecology-one-turn-of-the-wrist.html",
+      "title": "One Turn of the Wrist",
+      "image": "/ecology-one-turn-of-the-wrist.webp",
+      "alt": "wide open and grateful",
+      "caption": "Happiness starts with a splash.",
+      "desc": "One in four people still lack safe drinking water. A playful look at where water has been and what one open heart can set going.",
       "section": "Ecology",
       "homepageEligible": true,
       "approved": true,
       "pathway": "renew",
-      "width": 1280,
-      "height": 1917,
-      "sizes": [
-        480,
-        900
-      ]
-    },
-    {
-      "url": "/modern-tools-caught-mid-fall.html",
-      "title": "Caught Mid-Fall",
-      "image": "/modern-tools-caught-mid-fall.webp",
-      "alt": "held at the edge of falling",
-      "caption": "Sometimes the jolt is what brings us back.",
-      "desc": "A Henley Business School survey found 61% of workers couldn't keep up with the pace of change. On the jolts that bring us back to where we are.",
-      "section": "Modern Tools",
-      "homepageEligible": true,
-      "approved": true,
-      "pathway": "reset",
       "width": 1280,
       "height": 1920,
       "sizes": [
@@ -51,18 +33,36 @@
       ]
     },
     {
-      "url": "/inner-work-the-face-we-put-on.html",
-      "title": "The Face We Put On",
-      "image": "/inner-work-the-face-we-put-on.webp",
-      "alt": "seeing ourselves honestly, piece by piece",
-      "caption": "Wear the face you've picked.",
-      "desc": "NYU research suggests holding back feelings may be less harmful when it's a deliberate choice. On holiday tables, brave faces and real smiles.",
+      "url": "/modern-tools-meanwhile-the-fish.html",
+      "title": "Meanwhile, the Fish",
+      "image": "/modern-tools-meanwhile-the-fish.webp",
+      "alt": "gliding, entirely unbothered",
+      "caption": "Some things never wait for Friday.",
+      "desc": "Dutch research found holiday happiness arrives before the trip. On screens, waiting and the happy moments hiding in an ordinary Tuesday.",
+      "section": "Modern Tools",
+      "homepageEligible": true,
+      "approved": true,
+      "pathway": "reset",
+      "width": 1100,
+      "height": 733,
+      "sizes": [
+        480,
+        900
+      ]
+    },
+    {
+      "url": "/inner-work-frightfully-happy.html",
+      "title": "Frightfully Happy",
+      "image": "/inner-work-frightfully-happy.webp",
+      "alt": "silly, sunny lightness",
+      "caption": "Held up by something bigger.",
+      "desc": "A German study found a week of playful exercises lifted people's wellbeing for a time. On floating, giggling and daring to say we're happy.",
       "section": "Inner Work",
       "homepageEligible": true,
       "approved": true,
       "pathway": "becoming",
       "width": 1280,
-      "height": 853,
+      "height": 1920,
       "sizes": [
         480,
         900
@@ -70,6 +70,54 @@
     }
   ],
   "library": [
+    {
+      "url": "/ecology-one-turn-of-the-wrist.html",
+      "title": "One Turn of the Wrist",
+      "image": "/ecology-one-turn-of-the-wrist.webp",
+      "alt": "wide open and grateful",
+      "caption": "Happiness starts with a splash.",
+      "desc": "One in four people still lack safe drinking water. A playful look at where water has been and what one open heart can set going.",
+      "section": "Ecology",
+      "homepageEligible": true,
+      "approved": true,
+      "pathway": "renew"
+    },
+    {
+      "url": "/modern-tools-meanwhile-the-fish.html",
+      "title": "Meanwhile, the Fish",
+      "image": "/modern-tools-meanwhile-the-fish.webp",
+      "alt": "gliding, entirely unbothered",
+      "caption": "Some things never wait for Friday.",
+      "desc": "Dutch research found holiday happiness arrives before the trip. On screens, waiting and the happy moments hiding in an ordinary Tuesday.",
+      "section": "Modern Tools",
+      "homepageEligible": true,
+      "approved": true,
+      "pathway": "reset"
+    },
+    {
+      "url": "/inner-work-frightfully-happy.html",
+      "title": "Frightfully Happy",
+      "image": "/inner-work-frightfully-happy.webp",
+      "alt": "silly, sunny lightness",
+      "caption": "Held up by something bigger.",
+      "desc": "A German study found a week of playful exercises lifted people's wellbeing for a time. On floating, giggling and daring to say we're happy.",
+      "section": "Inner Work",
+      "homepageEligible": true,
+      "approved": true,
+      "pathway": "becoming"
+    },
+    {
+      "url": "/wellbeing-last-one-in.html",
+      "title": "Last One In",
+      "image": "/wellbeing-last-one-in.webp",
+      "alt": "airborne before good sense arrives",
+      "caption": "The sea is better with company.",
+      "desc": "Oxford rowers handled far more discomfort training as a crew than alone. On cold seas, old friends and a body that knows its people.",
+      "section": "Wellbeing",
+      "homepageEligible": true,
+      "approved": true,
+      "pathway": "renew"
+    },
     {
       "url": "/ecology-the-elephants-walk.html",
       "title": "The Elephant's Walk",

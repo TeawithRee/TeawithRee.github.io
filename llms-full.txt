@@ -393,3 +393,19 @@ Description: NYU research suggests holding back feelings may be less harmful whe
 ## Who Leads the Dance?
 URL: https://www.teawithree.com/wellbeing-who-leads-the-dance.html
 Description: A Sheffield and York study found people who danced felt happier than those who cycled. On letting the body lead again.
+
+## One Turn of the Wrist
+URL: https://www.teawithree.com/ecology-one-turn-of-the-wrist.html
+Description: One in four people still lack safe drinking water. A playful look at where water has been and what one open heart can set going.
+
+## Meanwhile, the Fish
+URL: https://www.teawithree.com/modern-tools-meanwhile-the-fish.html
+Description: Dutch research found holiday happiness arrives before the trip. On screens, waiting and the happy moments hiding in an ordinary Tuesday.
+
+## Frightfully Happy
+URL: https://www.teawithree.com/inner-work-frightfully-happy.html
+Description: A German study found a week of playful exercises lifted people's wellbeing for a time. On floating, giggling and daring to say we're happy.
+
+## Last One In
+URL: https://www.teawithree.com/wellbeing-last-one-in.html
+Description: Oxford rowers handled far more discomfort training as a crew than alone. On cold seas, old friends and a body that knows its people.
