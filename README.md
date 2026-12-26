@@ -6,7 +6,7 @@ Words wander through ecology, inner work, wellbeing and the tools shaping our ti
 
 *Where reflection meets curiosity.*
 
-Written by Rehana Rutti in Cape Town, South Africa.
+Written by Rehana Rutti.
 
 Visit the website: [www.teawithree.com](https://www.teawithree.com)
 
