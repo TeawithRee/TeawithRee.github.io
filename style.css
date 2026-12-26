@@ -2105,12 +2105,3 @@ main.art h1:has(.title-share-wrap) {
 .footer-pages { margin-top:.7rem; font-size:.75rem; letter-spacing:.04em; }
 .footer-pages a { color:var(--ink-muted); text-decoration:none; }
 .footer-pages a:hover { color:var(--accent); }
-.editorial-page { max-width:850px; margin:0 auto; padding:clamp(6rem,10vw,9rem) 1.5rem 4rem; }
-.editorial-page h1 { font-family:"Cormorant Garamond",Georgia,serif; font-size:clamp(2.5rem,6vw,4.3rem); font-weight:400; line-height:1.05; margin:0 0 1rem; }
-.editorial-page .intro-copy { max-width:650px; color:var(--ink-secondary); font-size:1.08rem; line-height:1.8; margin:0 0 2.5rem; }
-.brewing-cover { display:block; width:min(100%,390px); height:auto; margin:2rem auto 2.5rem; }
-.brewing-episodes { display:grid; gap:1rem; }
-.brewing-episode { padding:1.3rem 1.4rem; border:1px solid var(--line); }
-.brewing-episode h2 { font-family:"Cormorant Garamond",Georgia,serif; font-size:1.7rem; font-weight:500; margin:0 0 .3rem; }
-.brewing-episode p { color:var(--ink-secondary); line-height:1.6; margin:.2rem 0 .8rem; }
-.brewing-episode a { color:var(--ink); text-underline-offset:.2em; }
